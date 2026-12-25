@@ -1,0 +1,11 @@
+{
+	"name": "English (Dictionary + LT)",
+	"version": "0.1",
+	"guid": "{B2C4D6E8-1F3A-4B5C-8D7E-9F0A1B2C3D4E}",
+	"locale": "en-US",
+	"fallbackLocale": "en",
+	"icon": "icon.ico",
+	"win8_icon": "",
+	"moduleName": "ime_lt_spell",
+	"serviceName": "LtSpellTextService"
+}
